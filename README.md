@@ -4,7 +4,6 @@
 
 **Testversion 0.5.0 ist verfügbar.** [Kostenloses Downloadkonto anlegen](https://artikeldeck.de/?p=register) oder [anmelden und Artikeldeck herunterladen](https://artikeldeck.de/?p=account). Die persönliche Seriennummer steht neben den Downloads.
 
-
 [Website](https://artikeldeck.de/) · [Umzug-Service und Datensicherung](https://artikeldeck.de/afterbuy-umzug/) · [Anleitung zum Wechsel von Afterbuy](https://artikeldeck.de/afterbuy-alternative/) · [Downloadkonto und Seriennummer](https://artikeldeck.de/?p=account) · [Schnittstellen](https://artikeldeck.de/schnittstellen/)
 
 ## Umzug-Service und Datensicherung
@@ -57,6 +56,9 @@ OTTO- und Gambio-Produktänderungen können vollständige Datensätze erfordern.
 Technische Referenzen sind die [OTTO Market API](https://api.otto.market/docs/api-docs) und die [Gambio REST API v2](https://developers.gambio.de/docs/API/v2/redoc-14a8da9e.html).
 
 
+## Wo lade ich Artikeldeck herunter?
+
+Das Downloadportal erreichst du unter [artikeldeck.de](https://artikeldeck.de/). Auch [artikel-deck.de](https://artikel-deck.de/) führt dich dorthin. Beide Adressen verwenden HTTPS. Für beide gilt dasselbe Downloadkonto. Das Passwort für die lokale Anwendung legst du beim ersten Start separat fest.
 
 ## Was ist hier auf GitHub?
 
