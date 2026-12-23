@@ -2,9 +2,15 @@
 
 **Artikel und Angebote zentral managen – direkt auf deinem Rechner.** Mit Artikeldeck pflegst du Preise, Bestände und Beschreibungen in einem lokalen Katalog. Du entscheidest, welche Änderungen an OTTO Market und Gambio gehen. Für eBay bereitest du neue Festpreisangebote vor.
 
-**Testversion 0.5.0 ist verfügbar.** [Kostenloses Downloadkonto anlegen](https://artikeldeck.de/?p=register) oder [anmelden und Artikeldeck herunterladen](https://artikeldeck.de/?p=account). Die persönliche Seriennummer steht neben den Downloads.
+**Testversion 0.6.0 ist verfügbar.** [Kostenloses Downloadkonto anlegen](https://artikeldeck.de/?p=register) oder [anmelden und Artikeldeck herunterladen](https://artikeldeck.de/?p=account). Die persönliche Seriennummer steht neben den Downloads.
 
 [Website](https://artikeldeck.de/) · [Umzug-Service und Datensicherung](https://artikeldeck.de/afterbuy-umzug/) · [Anleitung zum Wechsel von Afterbuy](https://artikeldeck.de/afterbuy-alternative/) · [Downloadkonto und Seriennummer](https://artikeldeck.de/?p=account) · [Schnittstellen](https://artikeldeck.de/schnittstellen/)
+
+## Desktop-Test für Windows und macOS
+
+Richte zuerst Artikeldeck Free ein und schalte es mit deiner Seriennummer frei. Eine vorhandene lokale Freischaltung genügt. Danach kannst du Free schließen. Unter Windows starte Artikeldeck-Lokal.cmd im entpackten Ordner. Auf dem Mac öffne das Terminal im Programmordner und starte sh lokal.sh. Beim ersten Start lädt pip die zusätzlichen Pakete. Die Anleitung steht in pilot/README.md.
+
+Probiere mit fiktiven Daten den automatischen CSV-Import, den Bestandsabgleich zwischen drei simulierten Shops und die lokalen Hinweise aus. Erstelle eine ZUGFeRD-Testrechnung mit eingebetteter XML, drucke einen Lieferschein oder buche eine Retoure. Der Test verwendet einen eigenen Datenordner. Er verarbeitet Dateien beim Start und bei geöffnetem Fenster. Er ruft keine echten Aufträge ab und ändert keine Angebote. Die Belege sind Muster.
 
 ## Ein Katalog für mehrere Verkaufskanäle
 
@@ -74,7 +80,7 @@ Hier findest du die Dokumentation, Versionshinweise und [SHA-256-Prüfsummen](SH
 
 ## Erster Start
 
-1. Lade das passende ZIP-Paket herunter und vergleiche seine Prüfsumme mit der Datei SHA256SUMS. Verwende unter Windows PowerShell mit `Get-FileHash .\artikeldeck-windows-x64-0.5.0.zip`, unter macOS `shasum -a 256 artikeldeck-free-0.5.0.zip` oder unter Linux `sha256sum artikeldeck-free-0.5.0.zip`.
+1. Lade das passende ZIP-Paket herunter und vergleiche seine Prüfsumme mit der Datei SHA256SUMS. Verwende unter Windows PowerShell mit `Get-FileHash .\artikeldeck-windows-x64-0.6.0.zip`, unter macOS `shasum -a 256 artikeldeck-free-0.6.0.zip` oder unter Linux `sha256sum artikeldeck-free-0.6.0.zip`.
 2. Entpacke die ganze Datei. Unter Windows x64 startest du Artikeldeck.cmd. Unter Linux und macOS brauchst du Python 3.11 oder 3.12 mit venv und pip. Führe im entpackten Ordner `./setup.sh` und danach `./start.sh` aus.
 3. Lege ein eigenes lokales Passwort fest. Öffne die Anwendung auf deinem Rechner unter http://127.0.0.1:8765/ und melde dich mit diesem Passwort an.
 4. Übernimm die Seriennummer aus deinem Downloadkonto. Hat der Rechner keinen Internetzugang, übertrage den Installationscode auf einem anderen Gerät in dein Downloadkonto und füge den Freischaltcode lokal ein. Die Einrichtung der Python-Umgebung benötigt zuvor die Abhängigkeiten.
@@ -86,8 +92,8 @@ Der Katalog funktioniert nach der Aktivierung offline. Beim ersten Marktplatzzug
 
 Das Portal prüft die signierten Paketinformationen bei jedem Download. Für ein Update ab Version 0.3.0 speicherst du die ZIP zusammen mit [release.json](release.json) und [release.sig](release.sig) im selben Ordner. Prüfe das Paket vor dem Entpacken mit der alten, vertrauenswürdigen Installation.
 
-- Windows im bisherigen Artikeldeck-Ordner unter cmd.exe mit `runtime\python.exe verify_update.py "%USERPROFILE%\Downloads\artikeldeck-windows-x64-0.5.0.zip"`
-- macOS oder Linux mit `.venv/bin/python verify_update.py ~/Downloads/artikeldeck-free-0.5.0.zip`
+- Windows im bisherigen Artikeldeck-Ordner unter cmd.exe mit `runtime\python.exe verify_update.py "%USERPROFILE%\Downloads\artikeldeck-windows-x64-0.6.0.zip"`
+- macOS oder Linux mit `.venv/bin/python verify_update.py ~/Downloads/artikeldeck-free-0.6.0.zip`
 
 Passe den Dateinamen an die Zielversion an. Installiere nur nach erfolgreicher Prüfung und Datensicherung. Bei der ersten Installation kannst du die Prüfsumme über diese Seite abgleichen. Der [öffentliche Prüfschlüssel](release.pub) gehört zur Paketprüfung. Das Windows-Programm selbst hat keine Authenticode-Signatur.
 
