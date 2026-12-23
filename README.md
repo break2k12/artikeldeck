@@ -1,11 +1,32 @@
 # Artikeldeck Free
 
-Lokales PIM für eBay, OTTO Market und Gambio mit Artikelimport aus Afterbuy. Kostenlos für Windows x64, macOS und Linux.
+**Afterbuy wechseln und Kundendaten sichern.** Lokales PIM für eBay, OTTO Market und Gambio mit Umzug-Service und Datensicherung. Kostenlos für Windows x64, macOS und Linux.
 
-**Testversion 0.4.0** · Das Portal befindet sich in Einrichtung. Download und Erstaktivierung sind erst möglich, sobald artikeldeck.de freigeschaltet ist.
+**Testversion 0.5.0** · Das Portal befindet sich in Einrichtung. Download und Erstaktivierung sind erst möglich, sobald artikeldeck.de freigeschaltet ist.
 
 
-[Website](https://artikeldeck.de/) · [Anleitung zum Wechsel von Afterbuy](https://artikeldeck.de/afterbuy-alternative/) · [Downloadkonto und Seriennummer](https://artikeldeck.de/?p=account) · [Schnittstellen](https://artikeldeck.de/schnittstellen/)
+[Website](https://artikeldeck.de/) · [Umzug-Service und Datensicherung](https://artikeldeck.de/afterbuy-umzug/) · [Anleitung zum Wechsel von Afterbuy](https://artikeldeck.de/afterbuy-alternative/) · [Downloadkonto und Seriennummer](https://artikeldeck.de/?p=account) · [Schnittstellen](https://artikeldeck.de/schnittstellen/)
+
+## Umzug-Service und Datensicherung
+
+Du möchtest Afterbuy wechseln und auch später noch eine Bestellung oder eine Kundennummer finden? Artikeldeck übernimmt Artikel in den bearbeitbaren Katalog und hält deine zusätzlichen Exporte als durchsuchbares Archiv auf deinem Rechner oder deinem eigenen Server bereit. Dafür brauchst du keine Kundendatei an den Anbieter zu schicken.
+
+1. Sichere vor dem Wechsel die benötigten Daten in Afterbuy. Prüfe Zeiträume, Filter, Berechtigungen und Stückzahlen. Exportiere Kunden, Bestellungen, Positionen, Adressen, Artikel, Zahlungs-, Versand- und Rechnungsdaten sowie weitere benötigte Tabellen. Verwende eindeutige Spaltennamen und nimm die ursprünglichen IDs mit. Speichere Rechnungs-PDFs, Bilder und andere externe Dateien gesondert.
+2. Öffne in Artikeldeck „Umzug-Service und Datensicherung“. Für bearbeitbare Einzelartikel hinterlege zuerst beide Afterbuy-Tokens. Der Abruf arbeitet die Seiten der Reihe nach ab, solange die Seite geöffnet ist. Bei einer Unterbrechung gibst du die letzte Seite erneut als Startseite an. Vorhandene Artikelnummern bleiben erhalten. Basisartikel, Variantenbeziehungen und fehlende Artikelnummern gehören zusätzlich ins Exportarchiv.
+3. Wähle je Datei den Datenbereich. Möglich sind CSV, TSV oder TXT mit Kopfzeile und XML. Bei verschachteltem XML gib den Namen des wiederkehrenden Elements ein, etwa Order. Grenzen je Export sind 16 MB, 100.000 Zeilen und 128 MB aufbereitete Daten. Teile größere Dateien in Afterbuy auf. Jede Datei ist eine eigene Momentaufnahme. Identische Dateien im gleichen Bereich werden erkannt. Sich überschneidende Exporte werden nicht zusammengeführt.
+4. Kontrolliere die Zeilenzahlen und suche stichprobenartig nach Kunden- und Auftragsnummern. Das Archiv erhält Originaldateien und verschlüsselt die durchsuchbaren Datensätze. Es erzeugt keine aktiven Kundenkonten, Aufträge oder Rechnungen. Nur die tatsächlich abgerufenen und exportierten Inhalte sind enthalten.
+5. Lade eine verschlüsselte .adbk-Sicherung herunter. Sie umfasst den lokalen Datenbankstand einschließlich Katalog, Exportarchiv, gespeicherter Zugänge, Schlüssel und vorhandener Freischaltungen. Das Sicherungspasswort hat mindestens 14 Zeichen. Bewahre es getrennt von der Datei auf. Es lässt sich nicht zurücksetzen.
+
+### Wiederherstellung testen
+
+Beende Artikeldeck. Verwende einen neuen, noch nicht vorhandenen Zielordner. Die Prüfung umfasst die verschlüsselte Sicherung und die Datenbank. Die folgenden Beispiele startest du im entpackten Programmordner und passt Pfad und Dateinamen an.
+
+- Windows in der Eingabeaufforderung mit `runtime\python.exe -I -B -X utf8 safe_backup.py "%USERPROFILE%\Downloads\Sicherung.adbk" "%LOCALAPPDATA%\Artikeldeck-Test"`
+- macOS oder Linux mit `.venv/bin/python safe_backup.py ~/Downloads/Sicherung.adbk ~/Artikeldeck-Test`
+
+Das Passwort wird verdeckt abgefragt. Für den Wechsel den bisherigen Datenordner bei gestopptem Dienst separat sichern und umbenennen. Den geprüften Ordner an seine Stelle setzen. Standardpfade sind %LOCALAPPDATA%\Artikeldeck unter Windows und ~/.artikeldeck unter macOS oder Linux. Bei einem eigenen Server die konfigurierte Adresse und ARTIKELDECK_HOME beachten. Starte die Anwendung mit dem lokalen Passwort aus der Sicherung und prüfe Stichproben. Vermeide parallele Zugriffe beider Installationen auf echte Angebote. Behalte den bisherigen Bestand, bis die Wiederherstellung geprüft ist.
+
+Die Exporte können personenbezogene Daten enthalten. Beschränke Zugriff und Aufbewahrung auf das Erforderliche. Schütze auch die Originaldateien und die Datenträger. Eine Löschung im Archiv betrifft keine früheren Sicherungen. Die separat verfügbare ältere Terminalfunktion „backup“ erzeugt nur eine SQLite-Kopie und benötigt den separat gesicherten Schlüssel.
 
 ## Ein Katalog für mehrere Verkaufskanäle
 
@@ -43,7 +64,7 @@ Hier findest du die Dokumentation, Versionshinweise und [SHA-256-Prüfsummen](SH
 
 ## Erster Start
 
-1. Lade das passende ZIP-Paket herunter und vergleiche seine Prüfsumme mit der Datei SHA256SUMS. Verwende unter Windows PowerShell mit `Get-FileHash .\artikeldeck-windows-x64-0.4.0.zip`, unter macOS `shasum -a 256 artikeldeck-free-0.4.0.zip` oder unter Linux `sha256sum artikeldeck-free-0.4.0.zip`.
+1. Lade das passende ZIP-Paket herunter und vergleiche seine Prüfsumme mit der Datei SHA256SUMS. Verwende unter Windows PowerShell mit `Get-FileHash .\artikeldeck-windows-x64-0.5.0.zip`, unter macOS `shasum -a 256 artikeldeck-free-0.5.0.zip` oder unter Linux `sha256sum artikeldeck-free-0.5.0.zip`.
 2. Entpacke die ganze Datei. Unter Windows x64 startest du Artikeldeck.cmd. Unter Linux und macOS brauchst du Python 3.11 oder 3.12 mit venv und pip. Führe im entpackten Ordner `./setup.sh` und danach `./start.sh` aus.
 3. Lege ein eigenes lokales Passwort fest. Öffne die Anwendung auf deinem Rechner unter http://127.0.0.1:8765/ und melde dich mit diesem Passwort an.
 4. Übernimm die Seriennummer aus deinem Downloadkonto. Hat der Rechner keinen Internetzugang, übertrage den Installationscode auf einem anderen Gerät in dein Downloadkonto und füge den Freischaltcode lokal ein. Die Einrichtung der Python-Umgebung benötigt zuvor die Abhängigkeiten.
@@ -55,8 +76,8 @@ Der Katalog funktioniert nach der Aktivierung offline. Beim ersten Marktplatzzug
 
 Das Portal prüft die signierten Paketinformationen bei jedem Download. Für ein Update ab Version 0.3.0 speicherst du die ZIP zusammen mit [release.json](release.json) und [release.sig](release.sig) im selben Ordner. Prüfe das Paket vor dem Entpacken mit der alten, vertrauenswürdigen Installation.
 
-- Windows im bisherigen Artikeldeck-Ordner unter cmd.exe mit `runtime\python.exe verify_update.py "%USERPROFILE%\Downloads\artikeldeck-windows-x64-0.4.0.zip"`
-- macOS oder Linux mit `.venv/bin/python verify_update.py ~/Downloads/artikeldeck-free-0.4.0.zip`
+- Windows im bisherigen Artikeldeck-Ordner unter cmd.exe mit `runtime\python.exe verify_update.py "%USERPROFILE%\Downloads\artikeldeck-windows-x64-0.5.0.zip"`
+- macOS oder Linux mit `.venv/bin/python verify_update.py ~/Downloads/artikeldeck-free-0.5.0.zip`
 
 Passe den Dateinamen an die Zielversion an. Installiere nur nach erfolgreicher Prüfung und Datensicherung. Bei der ersten Installation kannst du die Prüfsumme über diese Seite abgleichen. Der [öffentliche Prüfschlüssel](release.pub) gehört zur Paketprüfung. Das Windows-Programm selbst hat keine Authenticode-Signatur.
 
@@ -64,7 +85,7 @@ Passe den Dateinamen an die Zielversion an. Installiere nur nach erfolgreicher P
 
 - Für den Abruf von Afterbuy benötigst du Partner- und Account-Token. Bereits übernommene Artikelnummern werden beim erneuten Abruf übersprungen.
 - Für eBay benötigst du eigene API-Zugangsdaten. Teste zuerst in der Sandbox. Die Windows-Testversion ist auf die Sandbox ausgelegt. Prüfe vor jedem echten Angebot in der Linux- oder macOS-Ausgabe Preis, Bestand und bereits bestehende Angebote.
-- Free zählt bis zu 25 unterschiedliche eBay-SKUs je Installation ab dem Entwurf. Die Stückzahl ist dafür unerheblich. Die Anwendung übernimmt keine Rechnungen, Kunden oder Bestellungen.
+- Free zählt bis zu 25 unterschiedliche eBay-SKUs je Installation ab dem Entwurf. Die Stückzahl ist dafür unerheblich. Kunden- und Bestellexporte bleiben als lokales Archiv verfügbar.
 - Eine Seriennummer gilt für einen Datenordner. Sichere bei gestoppter Anwendung catalog.db und free.license sowie getrennt davon master.key. Bewahre die Sicherungen verschlüsselt auf. Bei einer Wiederherstellung benötigst du alle drei Dateien.
 
 ## Rückmeldungen

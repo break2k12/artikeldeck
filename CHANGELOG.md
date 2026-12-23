@@ -1,3 +1,7 @@
+# Artikeldeck Free 0.5.0
+
+Umzug-Service und Datensicherung für den Wechsel von Afterbuy. Fortlaufender Artikelabruf, durchsuchbares Exportarchiv für Kunden und Bestellungen sowie verschlüsselte lokale Sicherung und Wiederherstellung in einen neuen Ordner.
+
 # Artikeldeck Free 0.4.0
 
 Zentrale Artikelpflege mit Vorschau für bestehende OTTO- und Gambio-Artikel. Schreibzugriff ist standardmäßig deaktiviert.
