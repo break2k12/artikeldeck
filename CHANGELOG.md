@@ -1,3 +1,9 @@
+# Artikeldeck Free 0.4.0
+
+Zentrale Artikelpflege mit Vorschau für bestehende OTTO- und Gambio-Artikel. Schreibzugriff ist standardmäßig deaktiviert.
+
+25 statt 10 verschiedene eBay-Artikel je Installation. Nach dem Update bleiben Seriennummer, Freischaltung und bereits belegte Plätze erhalten. Die lokale Artikelverwaltung bleibt ohne Mengenbegrenzung.
+
 # Artikeldeck Free 0.3.0
 
 - Kostenlose Online-Freigabe für Marktplatzzugriffe mit sieben Tagen Ausfallreserve nach 30 Tagen

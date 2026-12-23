@@ -1,11 +1,11 @@
 {
-  "file": "artikeldeck-free-0.3.0.zip",
-  "size": 32695,
-  "sha256": "b505421c22ef65c85bbfe55e069b1c4594d75ca90030c3e937404b43ce6dc5b1",
-  "version": "0.3.0",
+  "file": "artikeldeck-free-0.4.0.zip",
+  "size": 41370,
+  "sha256": "d641f84e43ecb6fd1c361e7cb127801da1e7ab9c23cff3290c56e39af24742c5",
+  "version": "0.4.0",
   "windows": {
-    "file": "artikeldeck-windows-x64-0.3.0.zip",
-    "size": 17893926,
-    "sha256": "8804e59b450dc243fd0b0589daf192ab5ee7de34b11de128a163ce4387265ed2"
+    "file": "artikeldeck-windows-x64-0.4.0.zip",
+    "size": 17902725,
+    "sha256": "b0e74eb436cb348d76778bfe14f8b910b85b004e0091aaf14200cfb25e8237fe"
   }
 }
