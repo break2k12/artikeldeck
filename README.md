@@ -38,7 +38,7 @@ Technische Referenzen sind die [OTTO Market API](https://api.otto.market/docs/ap
 ## Entwicklerblog
 
 - [Wie teste ich ein eBay-Angebot in der Sandbox?](https://artikeldeck.de/entwicklerblog/ebay-sandbox/)
-- [Warum aus 119 Euro bei Gambio 100 Euro werden](https://artikeldeck.de/entwicklerblog/gambio-otto-preise/)
+- [Wie ändere ich den Preis im Shop, ohne ihn bei OTTO zu ändern?](https://artikeldeck.de/entwicklerblog/gambio-otto-preise/)
 - [Was passiert nach dem Wechsel mit meinen alten Bestellungen?](https://artikeldeck.de/entwicklerblog/afterbuy-daten-sichern/)
 
 ## Umzug-Service und Datensicherung
@@ -65,6 +65,8 @@ Die Exporte können personenbezogene Daten enthalten. Beschränke Zugriff und Au
 ## Wo lade ich Artikeldeck herunter?
 
 Das Downloadportal erreichst du unter [artikeldeck.de](https://artikeldeck.de/). Auch [artikel-deck.de](https://artikel-deck.de/) führt dich dorthin. Beide Adressen verwenden HTTPS. Für beide gilt dasselbe Downloadkonto. Das Passwort für die lokale Anwendung legst du beim ersten Start separat fest.
+
+Premium und Ultimate gibt es nur auf Anfrage. [Kontakt über die Website](https://artikeldeck.de/#download)
 
 ## Was ist hier auf GitHub?
 
