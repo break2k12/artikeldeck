@@ -2,7 +2,7 @@
 
 **Afterbuy wechseln und Kundendaten sichern.** Lokales PIM für eBay, OTTO Market und Gambio mit Umzug-Service und Datensicherung. Kostenlos für Windows x64, macOS und Linux.
 
-**Testversion 0.5.0** · Das Portal befindet sich in Einrichtung. Download und Erstaktivierung sind erst möglich, sobald artikeldeck.de freigeschaltet ist.
+**Testversion 0.5.0 ist verfügbar.** [Kostenloses Downloadkonto anlegen](https://artikeldeck.de/?p=register) oder [anmelden und Artikeldeck herunterladen](https://artikeldeck.de/?p=account). Die persönliche Seriennummer steht neben den Downloads.
 
 
 [Website](https://artikeldeck.de/) · [Umzug-Service und Datensicherung](https://artikeldeck.de/afterbuy-umzug/) · [Anleitung zum Wechsel von Afterbuy](https://artikeldeck.de/afterbuy-alternative/) · [Downloadkonto und Seriennummer](https://artikeldeck.de/?p=account) · [Schnittstellen](https://artikeldeck.de/schnittstellen/)
