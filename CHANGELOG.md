@@ -1,3 +1,9 @@
+# Artikeldeck Free 0.3.0
+
+- Kostenlose Online-Freigabe für Marktplatzzugriffe mit sieben Tagen Ausfallreserve nach 30 Tagen
+- Signierte Pakete und lokales Prüfwerkzeug
+- Lokaler Katalog bleibt nach der Erstaktivierung offline verfügbar
+
 # Artikeldeck Free 0.2.0
 
 - Persönliche Seriennummer neben beiden Downloads im Konto
